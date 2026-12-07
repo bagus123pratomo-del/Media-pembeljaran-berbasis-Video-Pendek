@@ -1,0 +1,6 @@
+{
+  "name": "Tomo Edu",
+  "description": "Website pembelajaran Tomo Edu berisi 9 Kegiatan Penguatan tentang kebakaran hutan dan lahan (karhutla), lingkungan, dan kearifan masyarakat Dayak di Kalimantan Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
